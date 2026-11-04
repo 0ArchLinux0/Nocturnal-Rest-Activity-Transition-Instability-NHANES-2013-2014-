@@ -6,7 +6,7 @@
   "title": "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014",
   "author": "Minjun Park",
   "affiliation": "School of Medicine, Sapporo Medical University, Sapporo, Japan",
-  "corresponding_email": "a25m080@sapmed.ac.jp",
+  "corresponding_email": "bluebluerize900@gmail.com",
   "orcid": "0009-0002-5305-3491",
   "prepared": "2026-11-05",
   "starting_git_head": "286c74c4bf9c25fddcb2c2be19a365c443720290",
@@ -66,7 +66,7 @@
       "path": "Abstract_BRR.docx",
       "role": "standalone abstract (DOCX)",
       "bytes": 2720,
-      "sha256": "ecef35d29e1af0d80fb5a7dac6980d60d8acec8f6922144202f4425459510e95"
+      "sha256": "5bb52d3cf32ec2437bece164b4cbdc8f318e49fb089c50121d85e141b6523c27"
     },
     {
       "path": "Abstract_BRR.md",
@@ -77,20 +77,20 @@
     {
       "path": "Cover_Letter_BRR_FINAL.docx",
       "role": "cover letter (DOCX)",
-      "bytes": 3256,
-      "sha256": "66a7731b6bf447318388c8584ba47e4cc6ce8a6f7928d6856fe58a865ec8bbd5"
+      "bytes": 3259,
+      "sha256": "8d4ea7b563a25c7320f499a1cbaf76deaed032aa305d86bb6947204419b4570a"
     },
     {
       "path": "Cover_Letter_BRR_FINAL.md",
       "role": "cover letter source (Markdown)",
-      "bytes": 2714,
-      "sha256": "ecac8ab61623c6fef4926c56aea7e0af2a1d12ca8af062001f7256aee6cc6a92"
+      "bytes": 2719,
+      "sha256": "4f364aadeacb429d56eff181d47e35065536bb56753f6797bf2f8dcf20f0f7bb"
     },
     {
       "path": "Declarations_BRR.docx",
       "role": "standalone declarations (DOCX)",
       "bytes": 2875,
-      "sha256": "8ff2ead3c321cc336ce837505f91c6e3695984d6c2f20be4c666b07350867f17"
+      "sha256": "3ac3ecbd0db59b587ee52c12cfd523c1328cc8dbe012ba42c7964768ec066603"
     },
     {
       "path": "Declarations_BRR.md",
@@ -131,20 +131,20 @@
     {
       "path": "Manuscript_BRR_FINAL.docx",
       "role": "main manuscript (DOCX)",
-      "bytes": 667754,
-      "sha256": "bdec50e2c7c0d2c67d3ca4ab0609017f08f26c9260e801f02443063240b40319"
+      "bytes": 667757,
+      "sha256": "559eb29bd9c1f11c776426100e87fe5bd891d9d051e7f42bcb6a0a7f4f578ca4"
     },
     {
       "path": "Manuscript_BRR_FINAL.md",
       "role": "main manuscript source (Markdown)",
-      "bytes": 35161,
-      "sha256": "4d3177ca97b06fdb151041e66e42c67fc044cf0e1b7ce988f54d28300b258ec2"
+      "bytes": 35166,
+      "sha256": "fbd15126aa8da75b6bc38738cbb55433b33e203d9eab8db5d08f061a2bdc3d08"
     },
     {
       "path": "PORTAL_COPYPASTE.md",
       "role": "portal field text",
-      "bytes": 9486,
-      "sha256": "93c1fd199a7590afbe42c21cfa74f6acf22e77c2e326b0a4eaf7ff3f9c9300be"
+      "bytes": 9970,
+      "sha256": "558b6d1500b275ba657d47662a7d021c50bc1ac560be6e5261798103d45feaf1"
     },
     {
       "path": "REFERENCE_VALIDATION_BRR.md",
@@ -155,14 +155,14 @@
     {
       "path": "SUBMISSION_CHECKLIST.md",
       "role": "submission checklist",
-      "bytes": 8420,
-      "sha256": "2a68ae5034176a71cd982172dfc3613bb8ff6f86f7761288c61f7639f663ef19"
+      "bytes": 8534,
+      "sha256": "6d3ff253856f821a782c6b185cffb107bdde5224b6cc7f841bfca4c9d51389cf"
     },
     {
       "path": "Supplementary_Tables_BRR_FINAL.docx",
       "role": "supplementary Tables S1-S2 (DOCX)",
       "bytes": 2727,
-      "sha256": "9004033cb1013fdd6f7429c06eeda94395620771b27e0af2643d93916779fb22"
+      "sha256": "c8a3463eba45425f4d230759dcac950ca149d00869c7dd2ee0ecbd42bfb6a0f2"
     },
     {
       "path": "Supplementary_Tables_BRR_FINAL.md",
@@ -197,14 +197,14 @@
     {
       "path": "Title_Page_BRR.docx",
       "role": "title page (DOCX)",
-      "bytes": 2930,
-      "sha256": "24e7dacd8b8cf8b7ec424f02cdf8f0a8453549659945d1e071d26d21b4267b49"
+      "bytes": 2931,
+      "sha256": "a9347228f9ddba65c4051b82c487365860ec4abc7af0d8ec037c09f7ccad6352"
     },
     {
       "path": "Title_Page_BRR.md",
       "role": "title page source (Markdown)",
-      "bytes": 1965,
-      "sha256": "ac03617fd5b6bdd16e39973f3a420a980273896795564397d5bc2fce8a6a17b2"
+      "bytes": 1970,
+      "sha256": "38ed90243be8a603a8c8d6aee7af6d27fa97f7b80239fc1e939f133edacdc396"
     },
     {
       "path": "reference_validation.json",
@@ -214,7 +214,7 @@
     }
   ],
   "file_count": 25,
-  "total_bytes": 3005841,
+  "total_bytes": 3006461,
   "manifest_note": "submission_manifest.json is excluded from its own file hash list.",
   "portal_article_type": "Original Report",
   "portal": {
@@ -232,7 +232,11 @@
       "Supplementary_Tables_BRR_FINAL.docx",
       "Figure_1_ROC.tiff",
       "Figure_2_Resolution.tiff"
-    ]
+    ],
+    "account_email": "bluebluerize900@gmail.com",
+    "corresponding_author_email": "bluebluerize900@gmail.com",
+    "email_match": true,
+    "email_match_status": "PASS"
   },
   "dataset": {
     "name": "National Health and Nutrition Examination Survey (NHANES) 2013-2014",

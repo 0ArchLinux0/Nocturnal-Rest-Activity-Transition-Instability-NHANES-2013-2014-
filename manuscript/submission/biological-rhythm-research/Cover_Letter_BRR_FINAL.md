@@ -28,4 +28,4 @@ Minjun Park
 
 School of Medicine, Sapporo Medical University, Sapporo, Japan
 
-a25m080@sapmed.ac.jp
+bluebluerize900@gmail.com

@@ -5,6 +5,9 @@ Use this sheet for the Taylor & Francis Submission Portal (journal code NBRR). D
 ## Live portal status
 
 - Portal draft: `262645027`
+- Taylor & Francis account email: `bluebluerize900@gmail.com`
+- Corresponding-author email: `bluebluerize900@gmail.com`
+- Email match: PASS
 - Manuscript package type: Original Article
 - Portal article type: Original Report
 - Print option: black-and-white print selected
@@ -43,9 +46,20 @@ School of Medicine, Sapporo Medical University, Sapporo, Japan
 
 Minjun Park
 
-Email: a25m080@sapmed.ac.jp
+Email: bluebluerize900@gmail.com
 
 ORCID: 0009-0002-5305-3491
+
+```text
+TAYLOR_AND_FRANCIS_ACCOUNT_EMAIL=bluebluerize900@gmail.com
+CORRESPONDING_AUTHOR_EMAIL=bluebluerize900@gmail.com
+EMAIL_MATCH=PASS
+PORTAL_DRAFT=262645027
+PORTAL_ARTICLE_TYPE=Original Report
+SUBSCRIPTION_ROUTE=YES
+PAID_OA_SELECTED=NO
+APC_AUTHORIZED=NO
+```
 
 Institutional mailing address:
 
@@ -142,11 +156,11 @@ Minjun Park
 
 School of Medicine, Sapporo Medical University, Sapporo, Japan
 
-a25m080@sapmed.ac.jp
+bluebluerize900@gmail.com
 
 ## Publishing choice
 
-Subscription / non-open access. No APC. No submission, publication, or page charges. Do not select paid Gold Open Access. Print option: black-and-white print selected.
+Subscription / non-open access (`SUBSCRIPTION_ROUTE=YES`). No APC. No submission, publication, or page charges. Do not select paid Gold Open Access (`PAID_OA_SELECTED=NO`, `APC_AUTHORIZED=NO`). Print option: black-and-white print selected.
 
 ## Live portal upload set
 

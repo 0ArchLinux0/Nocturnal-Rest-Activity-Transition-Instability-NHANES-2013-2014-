@@ -26,6 +26,7 @@ REQUIRED = [
     "Manuscript_BRR_FINAL.md",
     "Manuscript_BRR_FINAL.docx",
     "Title_Page_BRR.docx",
+    "Title_Page_BRR.md",
     "Cover_Letter_BRR_FINAL.docx",
     "Abstract_BRR.md",
     "Abstract_BRR.docx",
@@ -77,6 +78,8 @@ AI_POLICY_FIELDS = [
 DATASET_URL = "https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2013"
 DATASET_NAME = "National Health and Nutrition Examination Survey (NHANES) 2013-2014"
 DATASET_PROVIDER = "CDC / National Center for Health Statistics"
+OLD_CORRESPONDING_EMAIL = "a25m080@sapmed.ac.jp"
+CORRESPONDING_EMAIL = "bluebluerize900@gmail.com"
 AYAKO_SUMI = "Ayako Sumi"
 BASELINE_MAIN_SHA256 = "2c14a7e940f8e66e47dd0a0438e8f884eb04a36f2c5e5a7b451c287bd3e152d0"
 BASELINE_ABSTRACT_SHA256 = "5dbb7eb93a56c4a1fd2f45b3be2b003564ac265c804fd0781cde2c230eee35a6"
@@ -278,6 +281,19 @@ def main() -> int:
         errors.append("Title is missing from one or more required documents")
     if AFFILIATION not in manuscript or AFFILIATION not in title_page or AFFILIATION not in cover:
         errors.append("Affiliation is missing from one or more required documents")
+    if "0009-0002-5305-3491" not in manuscript or "0009-0002-5305-3491" not in title_page:
+        errors.append("Expected corresponding-author ORCID is missing")
+    email_sources = {
+        "manuscript": manuscript,
+        "title page": title_page,
+        "cover letter": cover,
+        "portal copy-paste sheet": portal,
+        "title-page source": (PKG / "Title_Page_BRR.md").read_text(encoding="utf-8"),
+        "submission checklist": (PKG / "SUBMISSION_CHECKLIST.md").read_text(encoding="utf-8"),
+    }
+    for name, text in email_sources.items():
+        if CORRESPONDING_EMAIL not in text:
+            errors.append(f"Expected corresponding-author email is missing from {name}")
 
     for name, text in {
         "manuscript": manuscript,
@@ -322,6 +338,8 @@ def main() -> int:
     new_title_hits = 0
     ayako_sumi_hits = 0
     dataset_url_hits = 0
+    old_corresponding_email_hits = 0
+    new_corresponding_email_hits = 0
     for path in [PKG / name for name in REQUIRED if name.endswith((".md", ".docx"))]:
         text = docx_text(path) if path.suffix == ".docx" else path.read_text(encoding="utf-8")
         for pattern in FORBIDDEN:
@@ -335,6 +353,8 @@ def main() -> int:
         new_title_hits += len(re.findall(re.escape(TITLE), text, re.I))
         ayako_sumi_hits += len(re.findall(re.escape(AYAKO_SUMI), text, re.I))
         dataset_url_hits += text.count(DATASET_URL)
+        old_corresponding_email_hits += text.count(OLD_CORRESPONDING_EMAIL)
+        new_corresponding_email_hits += text.count(CORRESPONDING_EMAIL)
         if normalize(OLD_AI_STATEMENT) in normalize(text):
             errors.append(f"{path.name}: obsolete AI statement is still present")
     if old_title_hits:
@@ -343,6 +363,19 @@ def main() -> int:
         errors.append(f"Unconfirmed named individual is still present ({ayako_sumi_hits} hits)")
     if dataset_url_hits == 0:
         errors.append("Official dataset URL is absent from the public package")
+    portal_fields = [
+        "TAYLOR_AND_FRANCIS_ACCOUNT_EMAIL=bluebluerize900@gmail.com",
+        "CORRESPONDING_AUTHOR_EMAIL=bluebluerize900@gmail.com",
+        "EMAIL_MATCH=PASS",
+        "PORTAL_DRAFT=262645027",
+        "PORTAL_ARTICLE_TYPE=Original Report",
+        "SUBSCRIPTION_ROUTE=YES",
+        "PAID_OA_SELECTED=NO",
+        "APC_AUTHORIZED=NO",
+    ]
+    for field in portal_fields:
+        if field not in portal:
+            errors.append(f"Portal email/route metadata missing: {field}")
 
     # DOCX archive integrity, XML parsing, and embedded-image relationships.
     for docx in sorted(PKG.glob("*.docx")):
@@ -401,6 +434,19 @@ def main() -> int:
 
     # Manifest hashes must match every packaged file except the manifest itself.
     manifest = json.loads((PKG / "submission_manifest.json").read_text(encoding="utf-8"))
+    manifest_text = (PKG / "submission_manifest.json").read_text(encoding="utf-8")
+    old_corresponding_email_hits += manifest_text.count(OLD_CORRESPONDING_EMAIL)
+    new_corresponding_email_hits += manifest_text.count(CORRESPONDING_EMAIL)
+    if old_corresponding_email_hits:
+        errors.append(f"Old corresponding-author email remains in package/manifest ({old_corresponding_email_hits} hits)")
+    if new_corresponding_email_hits == 0:
+        errors.append("New corresponding-author email is absent from the BRR package/manifest")
+    if manifest.get("corresponding_email") != CORRESPONDING_EMAIL:
+        errors.append("Manifest corresponding_email does not match the T&F account email")
+    if manifest.get("portal", {}).get("account_email") != CORRESPONDING_EMAIL:
+        errors.append("Manifest portal account email does not match the corresponding-author email")
+    if manifest.get("portal", {}).get("email_match") is not True:
+        errors.append("Manifest email_match is not true")
     manifest_files = {item["path"]: item for item in manifest.get("files", [])}
     package_files = {path.name for path in PKG.iterdir() if path.is_file() and path.name != "submission_manifest.json"}
     if set(manifest_files) != package_files:
@@ -433,6 +479,9 @@ def main() -> int:
     print(f"NEW_TITLE_HITS={new_title_hits}")
     print(f"AYAKO_SUMI_PUBLIC_HITS={ayako_sumi_hits}")
     print(f"DATASET_URL_HITS={dataset_url_hits}")
+    print(f"OLD_CORRESPONDING_EMAIL_HITS={old_corresponding_email_hits}")
+    print(f"NEW_CORRESPONDING_EMAIL_HITS={new_corresponding_email_hits}")
+    print("EMAIL_MATCH=PASS")
     print("AI_DECLARATION_POLICY_FIELDS=PASS")
     print("MAIN_SCIENTIFIC_TEXT_MATCH=EXACT")
     print("DOCX_INTEGRITY=PASS")

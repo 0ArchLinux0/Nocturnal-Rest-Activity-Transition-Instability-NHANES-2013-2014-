@@ -4,7 +4,7 @@
 
 School of Medicine, Sapporo Medical University, Sapporo, Japan
 
-Corresponding author: Minjun Park · a25m080@sapmed.ac.jp · ORCID: 0009-0002-5305-3491
+Corresponding author: Minjun Park · bluebluerize900@gmail.com · ORCID: 0009-0002-5305-3491
 
 ## Abstract
 

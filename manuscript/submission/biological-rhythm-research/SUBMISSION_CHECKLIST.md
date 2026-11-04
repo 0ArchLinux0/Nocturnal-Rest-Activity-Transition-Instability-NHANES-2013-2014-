@@ -8,7 +8,11 @@
 
 **Title:** Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014
 
-**Author:** Minjun Park, School of Medicine, Sapporo Medical University, Sapporo, Japan
+**Author / corresponding author:** Minjun Park, School of Medicine, Sapporo Medical University, Sapporo, Japan
+
+**Corresponding-author email:** bluebluerize900@gmail.com
+
+**ORCID:** 0009-0002-5305-3491
 
 **Package prepared:** 4 November 2026; portal-compatibility patch 5 November 2026
 

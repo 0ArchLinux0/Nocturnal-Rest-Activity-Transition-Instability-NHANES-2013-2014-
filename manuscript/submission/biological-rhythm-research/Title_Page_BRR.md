@@ -8,7 +8,7 @@
 
 **Corresponding author:** Minjun Park
 
-**Email:** a25m080@sapmed.ac.jp
+**Email:** bluebluerize900@gmail.com
 
 **ORCID:** 0009-0002-5305-3491
 
