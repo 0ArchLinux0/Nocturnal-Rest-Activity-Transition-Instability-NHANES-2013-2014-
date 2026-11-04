@@ -1,0 +1,214 @@
+{
+  "journal": "Biological Rhythm Research",
+  "publisher": "Taylor & Francis",
+  "journal_code": "NBRR",
+  "article_type": "Original Article",
+  "title": "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014",
+  "author": "Minjun Park",
+  "affiliation": "School of Medicine, Sapporo Medical University, Sapporo, Japan",
+  "corresponding_email": "a25m080@sapmed.ac.jp",
+  "orcid": "0009-0002-5305-3491",
+  "prepared": "2026-11-04",
+  "starting_git_head": "a5cc9f2db371d4cb91b0bd4295fbed1a1e7bb976",
+  "package_commit": "recorded by Git metadata after commit",
+  "portal_submitted": false,
+  "scientific_results": {
+    "cohort_N": 4882,
+    "model1_N": 4508,
+    "model2_N": 4048,
+    "model1_beta": "10.1266279289",
+    "model2_beta": "5.7227824413",
+    "survey_model2_beta": "5.8668977012",
+    "oof_auc_delta": "0.0182405306",
+    "new_analyses_run": false,
+    "numerical_results_changed": false
+  },
+  "word_counts": {
+    "abstract": 177,
+    "main_text": 3045,
+    "references": 21
+  },
+  "validation": {
+    "status": "PASS",
+    "command": "python3 scripts/validate_brr_submission.py",
+    "number_guard": "python3 scripts/verify_manuscript_numbers.py -> NUMBER_GUARD=PASS",
+    "docx_integrity": "PASS",
+    "pdf_render": "PASS",
+    "pdf_page_counts": {
+      "Manuscript_BRR_FINAL.pdf": 13,
+      "Title_Page_BRR.pdf": 1,
+      "Cover_Letter_BRR_FINAL.pdf": 1,
+      "Abstract_BRR.pdf": 1,
+      "Declarations_BRR.pdf": 1,
+      "Supplementary_Tables_BRR_FINAL.pdf": 1
+    },
+    "visual_inspection": "PASS",
+    "figure_validation": "PASS: 600 dpi TIFF, pixel-identical to frozen PNG",
+    "table_validation": "PASS: byte-identical CSV",
+    "forbidden_text_hits": 0,
+    "obsolete_number_hits": 0
+  },
+  "publication_route": {
+    "model": "subscription / non-open access",
+    "apc": "none",
+    "submission_fee": "none",
+    "page_charges": "none",
+    "non_oa_zero_apc_route": "PASS"
+  },
+  "indexing_check": "PASS",
+  "files": [
+    {
+      "path": "Abstract_BRR.docx",
+      "role": "standalone abstract (DOCX)",
+      "bytes": 2727,
+      "sha256": "fc6521e37b848f05e166960854b1656630cd91ccea0706e70371a01151912a25"
+    },
+    {
+      "path": "Abstract_BRR.md",
+      "role": "standalone abstract source (Markdown)",
+      "bytes": 1634,
+      "sha256": "7864a7b127b8e24329a771a4197c3f5e89b3b7ad42b9d195e3674673ed825df7"
+    },
+    {
+      "path": "Cover_Letter_BRR_FINAL.docx",
+      "role": "cover letter (DOCX)",
+      "bytes": 3266,
+      "sha256": "b9d3f2c717833ceeb5dc1de131a1f883880f5108205bdc3b5659c717ecc0de52"
+    },
+    {
+      "path": "Cover_Letter_BRR_FINAL.md",
+      "role": "cover letter source (Markdown)",
+      "bytes": 2737,
+      "sha256": "4b7ce6d215f830f11a50a4499fc2e34c85c88203cf3dc492822e14e8bfe1ed70"
+    },
+    {
+      "path": "Declarations_BRR.docx",
+      "role": "standalone declarations (DOCX)",
+      "bytes": 2726,
+      "sha256": "d6fc11e6d36ec5b6b1a81846f15373a54c61bad6169e6b625beb390667405152"
+    },
+    {
+      "path": "Declarations_BRR.md",
+      "role": "standalone declarations source (Markdown)",
+      "bytes": 1653,
+      "sha256": "dc2caba3aa8c4c37bd7c3974c3555cdad54bdcdfcd18861906e5ecb284364fae"
+    },
+    {
+      "path": "Figure_1_ROC.png",
+      "role": "Figure 1, frozen PNG review copy",
+      "bytes": 565340,
+      "sha256": "1ab350674241b8f9e32d3f602c3023352d26837ac557a301adc6b30f084edb32"
+    },
+    {
+      "path": "Figure_1_ROC.tiff",
+      "role": "Figure 1, 600-dpi TIFF",
+      "bytes": 970060,
+      "sha256": "c34fe8d2c6840f55e0f5c6d6a29a31891b987d78c9b6e4fa293bdc210cd20606"
+    },
+    {
+      "path": "Figure_2_Resolution.png",
+      "role": "Figure 2, frozen PNG review copy",
+      "bytes": 250063,
+      "sha256": "61690247c73c6df03345e821662ca3719d6a263efe06fc8f0ce78406f7d8d381"
+    },
+    {
+      "path": "Figure_2_Resolution.tiff",
+      "role": "Figure 2, 600-dpi TIFF",
+      "bytes": 446892,
+      "sha256": "b984deaa56a6606f5ef64a2a58388d73df6b60468addb42329ec4914bf9ec79b"
+    },
+    {
+      "path": "Journal_Requirements_BRR.md",
+      "role": "journal requirements and fee-route record",
+      "bytes": 8013,
+      "sha256": "622e436867222198c8318d1d9cc6f368b3c7a2bc4bcba5e87ebd5c5e64fe2a8b"
+    },
+    {
+      "path": "Manuscript_BRR_FINAL.docx",
+      "role": "main manuscript (DOCX)",
+      "bytes": 667675,
+      "sha256": "a78950a8428f26020e5c1def597c61203ccc81f2d809c9fc99a7eff7f10edd2f"
+    },
+    {
+      "path": "Manuscript_BRR_FINAL.md",
+      "role": "main manuscript source (Markdown)",
+      "bytes": 34857,
+      "sha256": "a50dda0c591c7ac44aa616a1c4205756f0effa4f3f1a88e789ca9dfb829b90e6"
+    },
+    {
+      "path": "PORTAL_COPYPASTE.md",
+      "role": "portal field text",
+      "bytes": 6868,
+      "sha256": "ef89f946b69255c4a8275747dedaa9471075967f3972fe08f76aeeede938c207"
+    },
+    {
+      "path": "REFERENCE_VALIDATION_BRR.md",
+      "role": "reference validation record (Markdown)",
+      "bytes": 7909,
+      "sha256": "27474a764036748f34000509260d963b0ac34407e804079cc312c8efc851981e"
+    },
+    {
+      "path": "SUBMISSION_CHECKLIST.md",
+      "role": "submission checklist",
+      "bytes": 6712,
+      "sha256": "6ee1614a3a056342e67308336d2c593d6d744b31324af2d6da42930a1179240e"
+    },
+    {
+      "path": "Supplementary_Tables_BRR_FINAL.docx",
+      "role": "supplementary Tables S1-S2 (DOCX)",
+      "bytes": 2727,
+      "sha256": "e3a79f97068f190c84dc51fc99988e6949cb6cab503f906521d7a3a301fd46b0"
+    },
+    {
+      "path": "Supplementary_Tables_BRR_FINAL.md",
+      "role": "supplementary tables source (Markdown)",
+      "bytes": 1175,
+      "sha256": "b74dfb0bd584b6d19db6573a76bbdf5c2ba10064a2b67d4a234844f0edb842c9"
+    },
+    {
+      "path": "Table_1_BRR.csv",
+      "role": "Table 1 data (CSV)",
+      "bytes": 896,
+      "sha256": "81638fdc78e2446166e97258869dda3f090000125e963a95040619f231196628"
+    },
+    {
+      "path": "Table_2_BRR.csv",
+      "role": "Table 2 data (CSV)",
+      "bytes": 209,
+      "sha256": "8a113f47b780fce9f3b5536716b479fbcc5f99fcc0ef84f6475198b5e7fdec46"
+    },
+    {
+      "path": "Table_S1_BRR.csv",
+      "role": "Supplementary Table S1 data (CSV)",
+      "bytes": 132,
+      "sha256": "28b47c123fe97599ff2adafcf07a93d7368d9bde018c6250ff93a5a5d425ddb0"
+    },
+    {
+      "path": "Table_S2_BRR.csv",
+      "role": "Supplementary Table S2 data (CSV)",
+      "bytes": 295,
+      "sha256": "fd63fe7bf38f6e14c65e14549e4493cbd2b2dfea43aaadcafa927d9b9bf1fcaf"
+    },
+    {
+      "path": "Title_Page_BRR.docx",
+      "role": "title page (DOCX)",
+      "bytes": 2735,
+      "sha256": "ea6bba458b7ddffa3fe7ce9f4d32c218c47c268ff4dd6b532483cc59d0b6944b"
+    },
+    {
+      "path": "Title_Page_BRR.md",
+      "role": "title page source (Markdown)",
+      "bytes": 1587,
+      "sha256": "80045a984ef638194f3568894d8e10ddfb40c366d8ea01a96125edc2a8eeff76"
+    },
+    {
+      "path": "reference_validation.json",
+      "role": "reference validation record (JSON)",
+      "bytes": 9320,
+      "sha256": "96ed85f5d38d88819e2af98fa092ddb2441561f6ca028e59bc14fd29fdec8896"
+    }
+  ],
+  "file_count": 25,
+  "total_bytes": 2998208,
+  "manifest_note": "submission_manifest.json is excluded from its own file hash list."
+}
