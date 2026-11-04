@@ -1,4 +1,4 @@
-# Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014
+# Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014
 
 **Minjun Park**
 
@@ -168,7 +168,7 @@ The author reports there are no competing interests to declare.
 
 ### Data availability statement
 
-NHANES 2013–2014 data are publicly available from the U.S. Centers for Disease Control and Prevention. Analysis code and study outputs are available at https://github.com/0ArchLinux0/Nocturnal-Rest-Activity-Transition-Instability_NHANES-2013-2014.
+NHANES 2013-2014 data are publicly available from the U.S. Centers for Disease Control and Prevention, National Center for Health Statistics: https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2013. Analysis code and study outputs are available at https://github.com/0ArchLinux0/Nocturnal-Rest-Activity-Transition-Instability_NHANES-2013-2014.
 
 ### Author contributions
 
@@ -176,11 +176,11 @@ Minjun Park: Conceptualization, data curation, formal analysis, investigation, m
 
 ### Acknowledgements
 
-The author thanks Professor Ayako Sumi at Sapporo Medical University for insights and support, and acknowledges NCHS/CDC for providing NHANES data. The conclusions are those of the author and do not represent the official position of NCHS or CDC.
+The author acknowledges NCHS/CDC for providing the NHANES 2013-2014 data. The conclusions are those of the author and do not represent the official position of NCHS or CDC.
 
 ### Declaration of generative AI use
 
-During the preparation of this work, the author used OpenAI ChatGPT for language and structural editing. The author reviewed and edited the output and takes full responsibility for the content of the publication.
+OpenAI ChatGPT was used for language refinement and structural editing of author-prepared text. The version used for the final editing pass was GPT-5.6 Sol (accessed 5 November 2026). The author confirmed the originality and accuracy of the manuscript, verified the references, reviewed and edited all AI-assisted output, and checked the applicable terms of use and suitability of the tool for publication. The author takes full responsibility for the integrity and accuracy of the entire content.
 
 ## References
 

@@ -49,12 +49,37 @@ REQUIRED = [
     "submission_manifest.json",
 ]
 
-TITLE = "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014"
+TITLE = "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014"
+OLD_TITLE = "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014"
+OLD_TITLE_PATTERNS = [OLD_TITLE, "An Actigraphy Study of NHANES"]
 AFFILIATION = "School of Medicine, Sapporo Medical University, Sapporo, Japan"
 AI_STATEMENT = (
+    "OpenAI ChatGPT was used for language refinement and structural editing of author-prepared text. "
+    "The version used for the final editing pass was GPT-5.6 Sol (accessed 5 November 2026). "
+    "The author confirmed the originality and accuracy of the manuscript, verified the references, "
+    "reviewed and edited all AI-assisted output, and checked the applicable terms of use and suitability "
+    "of the tool for publication. The author takes full responsibility for the integrity and accuracy "
+    "of the entire content."
+)
+OLD_AI_STATEMENT = (
     "During the preparation of this work, the author used OpenAI ChatGPT for language and structural editing. "
     "The author reviewed and edited the output and takes full responsibility for the content of the publication."
 )
+AI_POLICY_FIELDS = [
+    "OpenAI ChatGPT was used for language refinement and structural editing of author-prepared text.",
+    "GPT-5.6 Sol (accessed 5 November 2026)",
+    "confirmed the originality and accuracy of the manuscript",
+    "verified the references",
+    "reviewed and edited all AI-assisted output",
+    "checked the applicable terms of use and suitability of the tool for publication",
+    "takes full responsibility for the integrity and accuracy of the entire content",
+]
+DATASET_URL = "https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2013"
+DATASET_NAME = "National Health and Nutrition Examination Survey (NHANES) 2013-2014"
+DATASET_PROVIDER = "CDC / National Center for Health Statistics"
+AYAKO_SUMI = "Ayako Sumi"
+BASELINE_MAIN_SHA256 = "2c14a7e940f8e66e47dd0a0438e8f884eb04a36f2c5e5a7b451c287bd3e152d0"
+BASELINE_ABSTRACT_SHA256 = "5dbb7eb93a56c4a1fd2f45b3be2b003564ac265c804fd0781cde2c230eee35a6"
 FORBIDDEN = [
     r"Psychiatry Research",
     r"Department of Medicine",
@@ -197,7 +222,7 @@ def main() -> int:
     abstract_doc = docx_text(PKG / "Abstract_BRR.docx")
     declarations = docx_text(PKG / "Declarations_BRR.docx")
     supplement = docx_text(PKG / "Supplementary_Tables_BRR_FINAL.docx")
-    all_text = "\n".join([manuscript, title_page, cover, abstract_doc, declarations, supplement])
+    portal = (PKG / "PORTAL_COPYPASTE.md").read_text(encoding="utf-8")
 
     # Frozen numerical values, at the precision used in the manuscript.
     freeze = json.loads(FREEZE.read_text(encoding="utf-8"))
@@ -242,16 +267,41 @@ def main() -> int:
     if "177 words" not in title_page or "3,045 words" not in title_page:
         errors.append("Title page word counts are missing or inconsistent")
 
-    if TITLE not in manuscript or TITLE not in title_page or TITLE not in cover or TITLE not in abstract_doc:
+    main_sha256 = hashlib.sha256(main_text().encode()).hexdigest()
+    abstract_sha256 = hashlib.sha256(markdown_abstract().encode()).hexdigest()
+    if main_sha256 != BASELINE_MAIN_SHA256:
+        errors.append(f"Main scientific text changed: {main_sha256}")
+    if abstract_sha256 != BASELINE_ABSTRACT_SHA256:
+        errors.append(f"Abstract body changed: {abstract_sha256}")
+
+    if TITLE not in manuscript or TITLE not in title_page or TITLE not in cover or TITLE not in abstract_doc or TITLE not in portal:
         errors.append("Title is missing from one or more required documents")
     if AFFILIATION not in manuscript or AFFILIATION not in title_page or AFFILIATION not in cover:
         errors.append("Affiliation is missing from one or more required documents")
-    if normalize(AI_STATEMENT) not in normalize(manuscript):
-        errors.append("Approved AI statement is missing from the manuscript")
-    if normalize(AI_STATEMENT) not in normalize(title_page):
-        errors.append("Approved AI statement is missing from the title page")
-    if normalize(AI_STATEMENT) not in normalize(declarations):
-        errors.append("Approved AI statement is missing from the declarations")
+
+    for name, text in {
+        "manuscript": manuscript,
+        "title page": title_page,
+        "declarations": declarations,
+        "portal copy-paste sheet": portal,
+    }.items():
+        if normalize(AI_STATEMENT) not in normalize(text):
+            errors.append(f"Exact AI statement is missing from {name}")
+        for field in AI_POLICY_FIELDS:
+            if field not in normalize(text):
+                errors.append(f"AI policy field missing from {name}: {field}")
+    for name, text in {
+        "manuscript": manuscript,
+        "title page": title_page,
+        "declarations": declarations,
+        "portal copy-paste sheet": portal,
+    }.items():
+        if DATASET_URL not in text:
+            errors.append(f"Official dataset URL is missing from {name}")
+    for field in (DATASET_NAME, DATASET_PROVIDER, "None / not applicable"):
+        if field not in portal:
+            errors.append(f"Dataset metadata field missing from portal sheet: {field}")
+
     if "not a circadian phase, period, or amplitude measure" not in normalize(manuscript):
         errors.append("Manuscript lacks the explicit non-circadian P01 statement")
 
@@ -268,6 +318,10 @@ def main() -> int:
     if re.search(r"\[\d+\]", manuscript):
         errors.append("Numbered in-text citation detected")
 
+    old_title_hits = 0
+    new_title_hits = 0
+    ayako_sumi_hits = 0
+    dataset_url_hits = 0
     for path in [PKG / name for name in REQUIRED if name.endswith((".md", ".docx"))]:
         text = docx_text(path) if path.suffix == ".docx" else path.read_text(encoding="utf-8")
         for pattern in FORBIDDEN:
@@ -276,6 +330,19 @@ def main() -> int:
         for value in OBSOLETE:
             if re.search(rf"(?<![\d.]){re.escape(value)}(?![\d.])", text):
                 errors.append(f"{path.name}: obsolete number {value}")
+        for pattern in OLD_TITLE_PATTERNS:
+            old_title_hits += len(re.findall(re.escape(pattern), text, re.I))
+        new_title_hits += len(re.findall(re.escape(TITLE), text, re.I))
+        ayako_sumi_hits += len(re.findall(re.escape(AYAKO_SUMI), text, re.I))
+        dataset_url_hits += text.count(DATASET_URL)
+        if normalize(OLD_AI_STATEMENT) in normalize(text):
+            errors.append(f"{path.name}: obsolete AI statement is still present")
+    if old_title_hits:
+        errors.append(f"Old title is still present ({old_title_hits} hits)")
+    if ayako_sumi_hits:
+        errors.append(f"Unconfirmed named individual is still present ({ayako_sumi_hits} hits)")
+    if dataset_url_hits == 0:
+        errors.append("Official dataset URL is absent from the public package")
 
     # DOCX archive integrity, XML parsing, and embedded-image relationships.
     for docx in sorted(PKG.glob("*.docx")):
@@ -362,6 +429,12 @@ def main() -> int:
     print(f"ABSTRACT_WORDS={abstract_words}")
     print(f"MAIN_TEXT_WORDS={main_words}")
     print(f"REFERENCES={len(refs)}")
+    print(f"OLD_TITLE_HITS={old_title_hits}")
+    print(f"NEW_TITLE_HITS={new_title_hits}")
+    print(f"AYAKO_SUMI_PUBLIC_HITS={ayako_sumi_hits}")
+    print(f"DATASET_URL_HITS={dataset_url_hits}")
+    print("AI_DECLARATION_POLICY_FIELDS=PASS")
+    print("MAIN_SCIENTIFIC_TEXT_MATCH=EXACT")
     print("DOCX_INTEGRITY=PASS")
     print("PDF_RENDER=PASS")
     print("FIGURES=PASS (600 dpi TIFF; frozen PNG pixel match)")

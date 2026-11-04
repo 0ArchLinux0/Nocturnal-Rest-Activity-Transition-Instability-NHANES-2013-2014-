@@ -1,4 +1,4 @@
-# Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014
+# Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014
 
 ## Abstract
 

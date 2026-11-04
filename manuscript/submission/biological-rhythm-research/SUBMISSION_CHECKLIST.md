@@ -2,15 +2,19 @@
 
 **Journal:** Biological Rhythm Research (Taylor & Francis; ISSN 0929-1016 / 1744-4179)
 
-**Article type:** Original Article
+**Manuscript package type:** Original Article
 
-**Title:** Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014
+**Portal article type:** Original Report
+
+**Title:** Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014
 
 **Author:** Minjun Park, School of Medicine, Sapporo Medical University, Sapporo, Japan
 
-**Package prepared:** 4 November 2026
+**Package prepared:** 4 November 2026; portal-compatibility patch 5 November 2026
 
-**Portal status:** NOT SUBMITTED. The author must review the package and complete the Taylor & Francis Submission Portal (journal code NBRR) personally.
+**Portal status:** NOT SUBMITTED. Draft `262645027` exists. The author must review the package and complete the Taylor & Francis Submission Portal (journal code NBRR) personally.
+
+**Live portal observations:** Draft `262645027`; article type `Original Report`; black-and-white print selected; paid Open Access NO; APC authorized NO.
 
 ## 1. Scientific freeze
 
@@ -25,7 +29,7 @@
 
 ## 2. Journal requirements
 
-- [x] Original Article selected; journal scope fit stated in the cover letter.
+- [x] Manuscript package type Original Article; portal article type Original Report (the portal's available original-research taxonomy); journal scope fit stated in the cover letter.
 - [x] Unstructured abstract of 177 words (limit 200).
 - [x] Six keywords (journal requires 3–6).
 - [x] Main-text word count reported: 3,045 words (journal has no word limit but requires a count).
@@ -33,11 +37,11 @@
 - [x] Title page with full author name, affiliation, corresponding-author email, ORCID, mailing address, keywords, word counts, and declaration summaries.
 - [x] Funding statement (no specific grant).
 - [x] Disclosure/competing-interests statement (none).
-- [x] Data availability statement with public NHANES source and code repository.
+- [x] Data availability statement with the official CDC/NCHS NHANES 2013-2014 cycle URL and code repository.
 - [x] Ethics approval and consent statement (NCHS Research Ethics Review Board Protocol #2011-17; parent-protocol consent; de-identified secondary analysis).
 - [x] Author contributions statement using CRediT roles.
-- [x] Acknowledgements.
-- [x] Generative-AI declaration using the approved exact wording.
+- [x] Acknowledgements: NCHS/CDC data acknowledgement only; no unconfirmed named individual.
+- [x] Generative-AI declaration using the approved Taylor & Francis policy wording, including tool version, access date, and author attestation.
 - [x] Figures supplied separately as 600-dpi TIFF and as PNG review copies; also embedded in the manuscript for review.
 - [x] Main and supplementary tables supplied as editable Word tables and CSV files.
 - [x] No highlights file required by the current instructions.
@@ -60,7 +64,7 @@
 |---|---|
 | `Manuscript_BRR_FINAL.docx` | Main manuscript with abstract, methods, results, discussion, declarations, and references |
 | `Manuscript_BRR_FINAL.md` | Editable Markdown source for the manuscript |
-| `Title_Page_BRR.docx` | Separate title page with author and declaration details |
+| `Title_Page_BRR.docx` | Separate title page with author and declaration details; retain for metadata/reference only, do not upload when no dedicated Title Page category exists |
 | `Cover_Letter_BRR_FINAL.docx` | Cover letter to the editors |
 | `Abstract_BRR.docx` | Standalone abstract and keywords |
 | `Declarations_BRR.docx` | Standalone declarations for portal entry |
@@ -99,13 +103,28 @@
 - [x] `NON_OA_ZERO_APC_ROUTE=PASS`.
 - [x] `INDEXING_CHECK=PASS` (journal indexed in BIOSIS, Current Contents/Life Sciences, EMBASE, PsycINFO, Science Citation Index, Scopus, and other databases).
 
-## 7. Remaining author actions (outside this package)
+## 7. Live portal upload set
+
+| Purpose | File |
+|---|---|
+| Main manuscript | `Manuscript_BRR_FINAL.docx` |
+| Cover letter | `Cover_Letter_BRR_FINAL.docx` |
+| Supplementary material | `Supplementary_Tables_BRR_FINAL.docx` |
+| Figure 1 | `Figure_1_ROC.tiff` |
+| Figure 2 | `Figure_2_Resolution.tiff` |
+
+Do not upload `Title_Page_BRR.docx`, `Abstract_BRR.docx`, `Declarations_BRR.docx`, Markdown files, JSON files, CSV validation files, or duplicate PNG figures unless the live portal explicitly requests them. Enter the abstract and declarations in the portal fields from `PORTAL_COPYPASTE.md`.
+
+`Title_Page_BRR.docx` remains in the canonical package for metadata/reference only. Do not upload it as "Supplementary Material - for review" when no dedicated Title Page category exists.
+
+## 8. Remaining author actions (outside this package)
 
 1. Review the manuscript and portal text for personal accuracy.
-2. Create/log in to the Taylor & Francis Submission Portal account.
-3. Upload the manuscript, title page, cover letter, figures, and supplementary files in the portal’s requested order.
-4. Enter the abstract, keywords, author details, declarations, and funding information from `PORTAL_COPYPASTE.md`.
-5. Confirm the subscription/non-open-access route and decline paid Open Access.
-6. Approve the PDF proof and complete submission.
+2. Log in to the Taylor & Francis Submission Portal and resume draft `262645027`.
+3. Upload the main manuscript, cover letter, supplementary tables, and the two TIFF figures in the portal’s requested order; do not upload the standalone title page unless explicitly requested.
+4. Enter the title, abstract, keywords, author details, declarations, AI attestation, dataset metadata, and funding information from `PORTAL_COPYPASTE.md`.
+5. Select portal article type `Original Report` (manuscript package type remains Original Article).
+6. Confirm the subscription/non-open-access route and decline paid Open Access; keep black-and-white print selected.
+7. Approve the PDF proof and stop before final Submit for author approval.
 
 **No portal submission has been performed.**

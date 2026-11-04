@@ -1,4 +1,4 @@
-# Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014
+# Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014
 
 **Article type:** Original Article
 
@@ -32,6 +32,6 @@ Japan
 
 **Disclosure statement:** The author reports there are no competing interests to declare.
 
-**Data availability:** NHANES 2013–2014 data are publicly available from the U.S. Centers for Disease Control and Prevention. Analysis code and study outputs are available at https://github.com/0ArchLinux0/Nocturnal-Rest-Activity-Transition-Instability_NHANES-2013-2014.
+**Data availability:** NHANES 2013-2014 data are publicly available from the U.S. Centers for Disease Control and Prevention, National Center for Health Statistics: https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2013. Analysis code and study outputs are available at https://github.com/0ArchLinux0/Nocturnal-Rest-Activity-Transition-Instability_NHANES-2013-2014.
 
-**Declaration of generative AI use:** During the preparation of this work, the author used OpenAI ChatGPT for language and structural editing. The author reviewed and edited the output and takes full responsibility for the content of the publication.
+**Declaration of generative AI use:** OpenAI ChatGPT was used for language refinement and structural editing of author-prepared text. The version used for the final editing pass was GPT-5.6 Sol (accessed 5 November 2026). The author confirmed the originality and accuracy of the manuscript, verified the references, reviewed and edited all AI-assisted output, and checked the applicable terms of use and suitability of the tool for publication. The author takes full responsibility for the integrity and accuracy of the entire content.

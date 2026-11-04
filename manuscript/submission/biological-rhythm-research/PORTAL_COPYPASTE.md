@@ -2,13 +2,26 @@
 
 Use this sheet for the Taylor & Francis Submission Portal (journal code NBRR). Do not select paid Gold Open Access.
 
+## Live portal status
+
+- Portal draft: `262645027`
+- Manuscript package type: Original Article
+- Portal article type: Original Report
+- Print option: black-and-white print selected
+- Paid Open Access: NO
+- APC authorization: NO
+- Final submission: NOT PERFORMED
+
 ## Article type
 
-Original Article
+- Manuscript package type: Original Article
+- Portal article type: Original Report
+
+"Original Report" is the portal's available original-research taxonomy for this submission. Do not rewrite the manuscript to match the portal label.
 
 ## Title
 
-Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014
+Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014
 
 ## Abstract (177 words)
 
@@ -60,9 +73,16 @@ No specific grant was received from any funding agency in the public, commercial
 
 The author reports there are no competing interests to declare.
 
+## Dataset metadata
+
+- Dataset name: National Health and Nutrition Examination Survey (NHANES) 2013-2014
+- Dataset provider: CDC / National Center for Health Statistics
+- Dataset URL: https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2013
+- Dataset DOI: None / not applicable
+
 ## Data availability statement
 
-NHANES 2013–2014 data are publicly available from the U.S. Centers for Disease Control and Prevention. Analysis code and study outputs are available at https://github.com/0ArchLinux0/Nocturnal-Rest-Activity-Transition-Instability_NHANES-2013-2014.
+NHANES 2013-2014 data are publicly available from the U.S. Centers for Disease Control and Prevention, National Center for Health Statistics: https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2013. Analysis code and study outputs are available at https://github.com/0ArchLinux0/Nocturnal-Rest-Activity-Transition-Instability_NHANES-2013-2014.
 
 ## Ethics approval and consent to participate
 
@@ -78,11 +98,19 @@ Minjun Park: Conceptualization, data curation, formal analysis, investigation, m
 
 ## Acknowledgements
 
-The author thanks Professor Ayako Sumi at Sapporo Medical University for insights and support, and acknowledges NCHS/CDC for providing NHANES data. The conclusions are those of the author and do not represent the official position of NCHS or CDC.
+The author acknowledges NCHS/CDC for providing the NHANES 2013-2014 data. The conclusions are those of the author and do not represent the official position of NCHS or CDC.
 
 ## Declaration of generative AI use
 
-During the preparation of this work, the author used OpenAI ChatGPT for language and structural editing. The author reviewed and edited the output and takes full responsibility for the content of the publication.
+OpenAI ChatGPT was used for language refinement and structural editing of author-prepared text. The version used for the final editing pass was GPT-5.6 Sol (accessed 5 November 2026). The author confirmed the originality and accuracy of the manuscript, verified the references, reviewed and edited all AI-assisted output, and checked the applicable terms of use and suitability of the tool for publication. The author takes full responsibility for the integrity and accuracy of the entire content.
+
+### Portal AI note
+
+- AI tool: OpenAI ChatGPT
+- Version for final editing pass: GPT-5.6 Sol
+- Access date: 5 November 2026
+- Purpose: Language refinement and structural editing of author-prepared text.
+- Author attestation: The author confirmed originality and accuracy, verified the references, reviewed and edited all AI-assisted output, checked the applicable terms of use and suitability for publication, and accepts full responsibility for the integrity and accuracy of the manuscript.
 
 ## Cover letter text
 
@@ -92,7 +120,7 @@ Editorial Office
 
 Biological Rhythm Research
 
-**Re: Original Article submission — “Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014”**
+**Re: Original Article submission — “Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014”**
 
 Dear Editors,
 
@@ -118,4 +146,22 @@ a25m080@sapmed.ac.jp
 
 ## Publishing choice
 
-Subscription / non-open access. No APC. No submission, publication, or page charges. Do not select paid Gold Open Access.
+Subscription / non-open access. No APC. No submission, publication, or page charges. Do not select paid Gold Open Access. Print option: black-and-white print selected.
+
+## Live portal upload set
+
+| Purpose | File |
+|---|---|
+| Main manuscript | `Manuscript_BRR_FINAL.docx` |
+| Cover letter | `Cover_Letter_BRR_FINAL.docx` |
+| Supplementary material | `Supplementary_Tables_BRR_FINAL.docx` |
+| Figure 1 | `Figure_1_ROC.tiff` |
+| Figure 2 | `Figure_2_Resolution.tiff` |
+
+Do not upload `Title_Page_BRR.docx`, `Abstract_BRR.docx`, `Declarations_BRR.docx`, Markdown files, JSON files, CSV validation files, or duplicate PNG figures unless the live portal explicitly requests them. Enter the abstract and declarations in the portal fields from this sheet.
+
+## Title page handling
+
+- Title page file: retain in the canonical package for metadata/reference only.
+- Portal upload: do not upload `Title_Page_BRR.docx` when no dedicated Title Page category exists. In particular, do not categorize it as "Supplementary Material - for review."
+- The main manuscript already contains the title, author, affiliation, corresponding author, and ORCID, and the portal captures author metadata separately.

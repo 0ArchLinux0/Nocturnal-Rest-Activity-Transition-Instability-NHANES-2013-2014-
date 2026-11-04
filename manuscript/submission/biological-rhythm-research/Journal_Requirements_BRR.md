@@ -1,6 +1,6 @@
 # Biological Rhythm Research — author instructions and journal scope
 
-**Access date:** 4 November 2026
+**Access date:** 4 November 2026; portal observations updated 5 November 2026
 
 **Primary sources (publisher):**
 
@@ -26,7 +26,9 @@ The instructions list:
 - short notes on research in progress;
 - summaries of activities, symposia and congresses of national and international organizations dealing with rhythmic phenomena.
 
-**Article type selected:** Original Article.
+**Article type selected:** Original Article. The live portal offers `Original Report` as its original-research taxonomy; select that portal label without rewriting the manuscript.
+
+**Type mapping:** `MANUSCRIPT_PACKAGE_TYPE=Original Article`; `PORTAL_ARTICLE_TYPE=Original Report`.
 
 ## Abstract
 
@@ -75,6 +77,8 @@ The current *Biological Rhythm Research* instructions do not require highlights 
 
 The instructions require all authors’ full names and affiliations on the cover page, identification of the corresponding author with an email address, and ORCID where available. The journal supports CRediT roles. A separate title page is supplied with the title, article type, author, affiliation, corresponding-author details, ORCID, mailing address, keywords, word counts, and declaration summaries.
 
+**Portal upload handling:** the live portal has no dedicated Title Page category. Retain `Title_Page_BRR.docx` in the canonical package for metadata/reference only and do not upload it as "Supplementary Material - for review" unless the portal explicitly requires a standalone title page. The main manuscript already contains the title, author, affiliation, corresponding author, and ORCID, and the portal captures author metadata separately.
+
 ## Required declarations
 
 The instructions and checklist require:
@@ -93,9 +97,11 @@ The manuscript includes all of these before the References. The ethics statement
 
 The instructions state: “Please include a statement disclosing whether and how generative AI has been used in the research and manuscript preparation process.”
 
-The manuscript uses the accepted narrow statement:
+The manuscript uses the Taylor & Francis policy-compliant statement:
 
-> During the preparation of this work, the author used OpenAI ChatGPT for language and structural editing. The author reviewed and edited the output and takes full responsibility for the content of the publication.
+> OpenAI ChatGPT was used for language refinement and structural editing of author-prepared text. The version used for the final editing pass was GPT-5.6 Sol (accessed 5 November 2026). The author confirmed the originality and accuracy of the manuscript, verified the references, reviewed and edited all AI-assisted output, and checked the applicable terms of use and suitability of the tool for publication. The author takes full responsibility for the integrity and accuracy of the entire content.
+
+The disclosure is limited to language refinement and structural editing of author-prepared text. It does not claim AI involvement in statistical analysis, results generation, interpretation, literature review, reference selection, figure creation, or data creation.
 
 ## Submission system
 
@@ -117,4 +123,15 @@ The publisher’s “Abstracting and indexing” list includes Biological Abstra
 
 ## Portal note
 
-The submission portal has not been opened for final submission in this task. The package is prepared for independent review and then portal submission through the author-controlled route. Do not select paid Gold Open Access at the publishing-choice step.
+The Taylor & Francis portal draft `262645027` exists but has not been finally submitted. Observed live-portal settings:
+
+- Portal article type: `Original Report`
+- Print option: black-and-white print selected
+- Paid Open Access: NO
+- APC authorization: NO
+- Title validation fix: ASCII-safe title without colon/subtitle or en dash
+- Title page upload: not required in the current portal; do not upload as a review supplement
+- Recommended upload set: `Manuscript_BRR_FINAL.docx`, `Cover_Letter_BRR_FINAL.docx`, `Supplementary_Tables_BRR_FINAL.docx`, `Figure_1_ROC.tiff`, `Figure_2_Resolution.tiff`
+- Dataset URL: https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2013
+
+The package remains prepared for portal submission through the author-controlled route. Do not select paid Gold Open Access at the publishing-choice step, and stop before final Submit for author approval.

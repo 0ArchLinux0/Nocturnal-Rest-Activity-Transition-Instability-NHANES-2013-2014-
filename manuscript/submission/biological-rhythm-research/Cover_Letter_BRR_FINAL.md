@@ -6,7 +6,7 @@ Editorial Office
 
 Biological Rhythm Research
 
-**Re: Original Article submission — “Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms: An Actigraphy Study of NHANES 2013–2014”**
+**Re: Original Article submission — “Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014”**
 
 Dear Editors,
 
